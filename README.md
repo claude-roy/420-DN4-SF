@@ -24,7 +24,7 @@ seront toujours avisés dans un délai raisonnable.
 | 7 |21 jan.| Sécurisation de la couche 2 (*port security*, *DHCP snooping*, etc.) <br> (Ressources, CyberOps Associate, module 17) | PT : 11.1.10 <br> ER : PT 11.6.1 | FW17\[1-3\]  | |
 | 8 |23 jan.<br>samedi| | **Évaluation 1 – sécurisation des appareils et des services réseau** | FW17\[1-2\] | |
 | 9 |23 jan.<br>samedi| Travail sur les exercices et évaluation | | FW17\[1-3\] |  |
-| 10 |26 jan.| | Exercice 1 : Services IP avec Linux | FW17\[1-3\] |**PT 11.6.1** |
+| 10 |26 jan.| | Exercice 1 : Services IP avec Linux | FW17\[1-2\] |**PT 11.6.1** |
 | 11 |28 jan.| CyberOps Associate, module 12 <br> CyberOps Associate, module 18 | Exercice 2 : Installation d'un pare-feu réseau | FW17\[1-2\] | |
 | 12 |2 fév.| | Exercice 3 : Sécurisation des services avec un pare-feu réseau (ER) | FW17\[1-2\] | **Évaluation 1 – sécurisation des appareils et des services réseau**|
 | 13 |4 fév.| Travail sur les exercices | | FW17\[2\] | |
@@ -60,6 +60,6 @@ l'évaluation ou la date de remise de l'évaluation. Pour l'EFCS, elle représen
 | Évaluation finale à caractère synthèse | 40 |
 | **Total** | **100** |  
 
----  
+---
 
-*Version 2026-11-18*
+*Version 2026-12-15*
