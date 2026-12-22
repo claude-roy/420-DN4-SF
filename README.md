@@ -60,6 +60,10 @@ l'évaluation ou la date de remise de l'évaluation. Pour l'EFCS, elle représen
 | Évaluation finale à caractère synthèse | 40 |
 | **Total** | **100** |  
 
+## Ressources
+
+- [Utilisation du site CyberQuébec](CyberQC.md) : connexion, documentation, accès aux VM, instantanés et gestion de l'état des VM.
+
 ---
 
-*Version 2026-12-15*
+*Version 2026-12-22*
